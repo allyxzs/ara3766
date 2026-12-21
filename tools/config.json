@@ -1,0 +1,33 @@
+{
+ "n": 3766,
+ "name": "History Timelines Date Offset Calculator",
+ "function": "adds days across history spans from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks",
+ "palette": "#d97706",
+ "layout": "bench",
+ "port": 37660,
+ "defaults": [
+  15.0,
+  3650.0,
+  365.0,
+  24.0
+ ],
+ "result": [
+  15.0,
+  10.0,
+  87600.0,
+  521.43
+ ],
+ "inputs": [
+  "Start day-of-year (fixed demo: 15 = Jan 15)",
+  "Days to add",
+  "Year length (365 or 366)",
+  "Hours per day"
+ ],
+ "outputs": [
+  "End day-of-year",
+  "Year boundaries crossed",
+  "Total hours added",
+  "Weeks added"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M12 60 H108\" stroke=\"#d97706\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"60\" r=\"10\" fill=\"#d97706\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#d97706\" opacity=\".7\"/><circle cx=\"92\" cy=\"60\" r=\"10\" fill=\"#d97706\" opacity=\".45\"/><path d=\"M28 50 V30 M60 70 V92 M92 50 V30\" stroke=\"#d97706\" stroke-width=\"5\"/></svg>"
+}
