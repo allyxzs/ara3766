@@ -1,0 +1,10 @@
+name: ara3766
+version: 0.1.0
+authors:
+  - allyxzs
+description: "History Timelines Date Offset Calculator — adds days across history spans from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3766, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3766:
+    main: src/main.cr
